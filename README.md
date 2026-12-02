@@ -1,4 +1,4 @@
-# Hey, I'm Benji 👋
+# Hey, I'm Benjamin 👋
 
 Founder, operator, builder.
 
